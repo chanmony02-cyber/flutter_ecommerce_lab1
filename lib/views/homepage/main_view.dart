@@ -18,8 +18,17 @@ class _HomeViewsState extends State<HomeViews> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      drawer: index == 1 ? Drawer() : null,
-      appBar: index == 1 ? AppBar(title: Text("Home")) : null,
+      drawer: index == 0 ? Drawer() : null,
+      appBar: index == 0
+          ? AppBar(
+              actions: [
+                Icon(Icons.search_rounded),
+                SizedBox(width: 10),
+                Icon(Icons.notifications),
+                SizedBox(width: 10),
+              ],
+            )
+          : null,
       body: _page[index],
       bottomNavigationBar: BottomNavigationBar(
         type: BottomNavigationBarType.fixed,

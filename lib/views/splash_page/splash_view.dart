@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:practice1/views/homepage/home_views.dart';
+import 'package:practice1/views/homepage/main_view.dart';
 
 class SplashView extends StatefulWidget {
   String routeName = "/space_page";
